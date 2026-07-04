@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Calculator</title>
+    <!-- Google Fonts Link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Calistoga&display=swap" rel="stylesheet" />
+
+    <!-- Tailwind v4 Browser Script -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Tailwind v4 Custom Configuration via CSS -->
+</head>
+
+<body>
+    <div class="flex flex-col md:flex-row bg-zinc-800 min-h-screen font-['Calistoga'] p-6">
+        <!-- left side -->
+        <div class="flex w-full md:w-2/5 md:items-center md:justify-center p-6">
+            <div class=" gap-2">
+                <h1 class="text-5xl md:text-9xl text-white font-bold">
+                    Calc<span class="text-yellow-600">+</span>
+                </h1>
+                <p class="text-xl md:text-3xl text-zinc-600 font-medium">
+                    Simple Calculator App
+                </p>
+            </div>
+        </div>
+        <!-- right side -->
+        <div class="flex w-full md:w-3/5 items-center justify-center">
+            <div class="flex flex-col h-auto w-[90%] max-w-sm border-4 border-gray-500 rounded-4xl p-4">
+                <div class="top-container flex justify-between px-4 ">
+                    <button type="button" class="history-btn text-white" data-value="history"><i
+                            class="fa fa-history"></i></button>
+                    <p class="currOp text-white">op: </p>
+                </div>
+                <div id="display"
+                    class="flex h-30 w-full text-white justify-end items-end overflow-hidden whitespace-nowrap text-6xl font-bold rounded-t-4xl">
+                    0
+                </div>
+                <div id="numpad"
+                    class="grid grid-cols-4  gap-2 [&>.button]:bg-zinc-700 [&>.button]:p-4 [&>.button]:text-center [&>.button]:rounded [&>.button]:cursor-pointer [&>.button]:text-2xl [&>.button]:text-white  [&>.button.op]:bg-orange-400 [&>.util]:bg-gray-500 [&>.evaluate]:bg-red-500 mt-4  ">
+                    <button type="button" class="button util" data-value="AC">AC</button>
+                    <button type="button" class="button util" data-value="+/-">+/-</button>
+                    <button type="button" class="button util" data-value="%">%</button>
+                    <button type="button" class="button op" data-value="/">/</button>
+                    <button type="button" class="button num" data-value="7">7</button>
+                    <button type="button" class="button num" data-value="8">8</button>
+                    <button type="button" class="button num" data-value="9">9</button>
+                    <button type="button" class="button op" data-value="*">*</button>
+                    <button type="button" class="button num" data-value="4">4</button>
+                    <button type="button" class="button num" data-value="5">5</button>
+                    <button type="button" class="button num" data-value="6">6</button>
+                    <button type="button" class="button op" data-value="+">+</button>
+                    <button type="button" class="button num" data-value="1">1</button>
+                    <button type="button" class="button num" data-value="2">2</button>
+                    <button type="button" class="button num" data-value="3">3</button>
+                    <button type="button" class="button op" data-value="-">-</button>
+                    <button type="button" class="button num" data-value=".">.</button>
+                    <button type="button" class="button num" data-value="0">0</button>
+                    <button type="button" class="button evaluate col-span-2" data-value="=">=</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="app.js"></script>
+
+</html>
